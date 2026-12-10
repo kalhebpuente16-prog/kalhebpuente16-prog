@@ -1,64 +1,33 @@
 
-<div align="center">
+![Kalheb Puente – Backend Developer](https://github.com/kalhebpuente16-prog/kalhebpuente16-prog/blob/main/Gemini_Generated_Image_8j0rlc8j0rlc8j0r.jpeg?raw=true)
+## Hola, soy Kalheb
 
-  <h1>Kalheb Puente Cabello</h1>
+### Data Analyst · Lima, PE PE
 
-  <h3>DATA SCIENCE & BIG DATA STUDENT</h3>
-
-  <p>
-    Python · SQL Server · Power BI · Databricks
-  </p>
-
-  <p>
-    Transformando datos en información para tomar mejores decisiones.
-  </p>
-
-  <br>
-
-  <a href="https://github.com/TU_USUARIO">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/kalheb-puente">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/kalheb-puente/) · [Gmail](kalheb.puente16@gmail.com)
 
 ---
 
-## About Me
+### Stack
 
-Soy estudiante de Big Data y Ciencia de Datos en TECSUP, interesado en el análisis de datos, inteligencia de negocios y desarrollo de soluciones basadas en datos.
+<div align="right">
 
-Me enfoco en utilizar herramientas tecnológicas para transformar información en conocimiento útil para la toma de decisiones.
+### Stack
 
-Actualmente estoy fortaleciendo mis conocimientos en:
+<div align="right">
 
-- Análisis y procesamiento de datos.
-- Desarrollo de consultas SQL.
-- Visualización de datos y Business Intelligence.
-- Automatización y procesamiento de información.
-- Tecnologías de Big Data.
+### Stack
 
----
-
-## Tech Stack
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode&theme=dark" />
-
-  <br><br>
-
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
-
-</div>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" height="45" alt="Python" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/databricks/FF3621" width="45" height="45" alt="Databricks" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="45" height="45" alt="SQL Server" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="45" height="45" alt="Power BI" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code" />
 
 ---
 
-## Featured Projects
+### Projets 
 
 | Proyecto | Descripción | Tecnologías |
 |:---|:---|:---|
@@ -67,31 +36,3 @@ Actualmente estoy fortaleciendo mis conocimientos en:
 | **DataStock AI** | Propuesta de solución inteligente para optimizar el control de inventarios en minimarkets. | Python · Data Analytics |
 
 ---
-
-## GitHub Activity
-
-<div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=0d1117&color=00d68f&line=00d68f&point=00d68f&area=true&hide_border=true" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-  <img src="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-  <h3>Let's connect and build something with data!</h3>
-
-  <p>© 2026 Kalheb Puente Cabello</p>
-
-</div>
