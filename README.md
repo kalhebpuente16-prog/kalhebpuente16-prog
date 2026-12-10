@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### Data Analyst · Lima, PE
+### Data Analyst · Lima, Perú
 
 Convierto datos en decisiones — pipelines, SQL y dashboards. Python · Databricks · SQL.
 
