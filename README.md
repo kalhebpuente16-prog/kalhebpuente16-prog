@@ -1,5 +1,5 @@
 
-![Kalheb Puente – Backend Developer](https://github.com/kalhebpuente16-prog/kalhebpuente16-prog/blob/main/Gemini_Generated_Image_8j0rlc8j0rlc8j0r.jpeg?raw=true)
+![Kalheb Puente – Backend Developer](https://github.com/kalhebpuente16-prog/kalhebpuente16-prog/blob/main/Gemini_Generated_Image_ppr8lpppr8lpppr8.jpeg?raw=true)
 ## Hola, soy Kalheb
 
 ### Data Analyst · Lima, PE PE
