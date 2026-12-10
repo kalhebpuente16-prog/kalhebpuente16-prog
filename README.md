@@ -6,7 +6,7 @@
 
 Convierto datos en decisiones — pipelines, SQL y dashboards. Python · Databricks · SQL.
 
-[LinkedIn](https://www.linkedin.com/in/kalheb-puente/) · [Email](mailto:kalheb.puente16@gmail.com) · [GitHub](https://github.com/kalhebpuente16-prog)
+[LinkedIn](https://www.linkedin.com/in/kalheb-puente/) · [Email](kalheb.puente16@gmail.com) · [GitHub](https://github.com/kalhebpuente16-prog)
 
 </div>
 
