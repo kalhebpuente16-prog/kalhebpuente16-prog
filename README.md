@@ -16,7 +16,7 @@ Convierto datos en decisiones — pipelines, SQL y dashboards. Python · Databri
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,git,vscode&theme=dark" alt="Stack" />
+<img src="https://skillicons.dev/icons?i=py,git,github,vscode&theme=dark" alt="Stack" />
 
 <sub>También: Databricks · Power BI · SQL Server · Pandas · Excel</sub>
 
