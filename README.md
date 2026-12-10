@@ -32,10 +32,4 @@ Convierto datos en decisiones — pipelines, SQL y dashboards. Python · Databri
 | [**SmartBasket AI**](https://github.com/kalhebpuente16-prog/Proyecto-erp-reabastecimiento-bodegas) | ERP local para bodegas: lista de pedido con semáforo y motivo de cada cantidad. Validado con Lean Startup. | JavaScript · Node.js |
 | [**Auditoría de calidad**](https://github.com/kalhebpuente16-prog/auditoria-calidad-win) | Auditoría semiautomática de calidad en llamadas de venta. | Python |
 
----
 
-<div align="center">
-
-<img src="https://ghchart.rshah.org/39d353/kalhebpuente16-prog" alt="Contribuciones" width="100%" />
-
-</div>
